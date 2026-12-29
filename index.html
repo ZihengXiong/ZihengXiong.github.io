@@ -11,6 +11,9 @@
         />
         <style>
             /* --- 全局样式 --- */
+            html {
+                scroll-behavior: smooth;
+            }
             body {
                 font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
                 color: #333;
@@ -128,6 +131,50 @@
                 font-weight: bold;
             }
 
+            .section-title {
+                margin-top: 32px;
+                margin-bottom: 14px;
+                padding-bottom: 6px;
+                border-bottom: 1px solid #eee;
+                color: #222;
+            }
+
+            .news-list,
+            .pub-list {
+                padding-left: 20px;
+                margin: 0;
+            }
+
+            .news-list li {
+                margin-bottom: 8px;
+                color: #444;
+            }
+
+            .pub-list li {
+                margin-bottom: 16px;
+                color: #444;
+            }
+
+            .pub-title {
+                font-weight: 600;
+                color: #222;
+            }
+
+            .pub-link {
+                margin-left: 6px;
+                font-weight: 500;
+            }
+
+            .pub-authors {
+                margin-top: 4px;
+                font-size: 0.95rem;
+                color: #555;
+            }
+
+            .pub-authors b {
+                color: #222;
+            }
+
             /* 模拟截图中的图表区域 */
             .research-diagram {
                 border: 1px solid #eee;
@@ -171,7 +218,7 @@
             </div>
             <nav class="nav-links">
                 <a href="#">Home</a>
-                <a href="#">Publications</a>
+                <a href="#publications">Publications</a>
                 <a href="#">Research</a>
                 <a href="#">CV</a>
             </nav>
@@ -269,9 +316,10 @@
                     </p>
 
                     <p>
-                        My research interests include <b>AI Infra</b>,
-                        <b>Recommender Systems</b>, and
-                        <b>Reinforcement Learning</b>.
+                        My research interests include
+                        <b>Generative Recommender Systems</b>,
+                        <b>Multi-Agent Systems</b>, and
+                        <b>RSI</b>.
                         <!-- Currently, I am working on the <span class="lab-highlight">NICE Project</span>. -->
                     </p>
                 </div>
@@ -283,14 +331,45 @@
                 <img src="https://via.placeholder.com/800x400?text=Place+Your+Research+Diagram+Here" alt="Research Diagram">
             </div>
         -->
-                <br />
-                <h3>News</h3>
-                <ul>
-                    <li>[2026.09] Will start my MPhil journey at CUHK.</li>
-                </ul>
-                <ul>
-                    <li>[2022.09] Started my Undergrad. journey at CUHK.</li>
-                </ul>
+                <section id="news">
+                    <h3 class="section-title">News</h3>
+                    <ul class="news-list">
+                        <li>
+                            [2026.12] One paper accepted to <b>ICLR 2027</b>!
+                        </li>
+                        <li>[2026.09] Will start my MPhil journey at CUHK.</li>
+                        <li>
+                            [2022.09] Started my Undergrad. journey at CUHK.
+                        </li>
+                    </ul>
+                </section>
+
+                <section id="publications">
+                    <h3 class="section-title">Publications</h3>
+                    <ul class="pub-list">
+                        <li>
+                            <div>
+                                <span class="pub-title"
+                                    >False Belief Dissemination, Persistence and
+                                    Mitigation in Multi-Agent Social Networks
+                                    Through the Lens of the Mandela Effect</span
+                                >
+                                <a
+                                    class="pub-link"
+                                    href="https://arxiv.org/abs/2610.33026"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    >[PDF]</a
+                                >
+                            </div>
+                            <div class="pub-authors">
+                                Dianzhi Yu*, Hongru Wang*, <b>Ziheng Xiong</b>,
+                                Yanyu Chen, Zixing Song, Jianting Chen, Zhenfei
+                                Yin, Jeff Z. Pan, Amos Storkey†, Irwin King†
+                            </div>
+                        </li>
+                    </ul>
+                </section>
             </main>
         </div>
     </body>
